@@ -1,28 +1,24 @@
-# 🎬 Movie Recommendation System
+#  Movie Recommendation System
 
-## 📌 Overview
+## Overview
 
 This project is a **Content-Based Movie Recommendation System** that recommends movies similar to a movie selected by the user.
-
 The system analyzes the movie's **overview, genres, and keywords** and finds movies with similar content using **CountVectorizer** and **Cosine Similarity**.
 
-The application is built using **Python and Streamlit** to provide an interactive user interface.
+---
+
+## Features
+
+* Movie recommendation based on content similarity
+* Select a movie from a dropdown
+*  Content-Based Filtering
+*  Text feature extraction using CountVectorizer
+*  Movie similarity calculation using Cosine Similarity
+*  Interactive Streamlit interface
 
 ---
 
-## ✨ Features
-
-* 🎬 Movie recommendation based on content similarity
-* 🔎 Select a movie from a dropdown
-* 🤖 Content-Based Filtering
-* 📊 Text feature extraction using CountVectorizer
-* 📐 Movie similarity calculation using Cosine Similarity
-* ⭐ Top 5 similar movies recommended
-* 🖥️ Interactive Streamlit interface
-
----
-
-## 🛠️ Technologies Used
+## Technologies Used
 
 * Python
 * Pandas
@@ -32,19 +28,13 @@ The application is built using **Python and Streamlit** to provide an interactiv
 
 ---
 
-## 📂 Dataset
+## Dataset
 
 The project uses the **TMDB 5000 Movies Dataset**.
 
-The following features are used:
-
-* `title`
-* `overview`
-* `genres`
-* `keywords`
+The following features are used:* `title`,* `overview`,* `genres`,* `keywords`
 
 These features are combined into a single `tags` column for recommendation.
-
 ---
 
 ## ⚙️ How It Works
@@ -86,7 +76,7 @@ Streamlit App
 
 ---
 
-## 🚀 Installation
+## Installation
 
 Clone the repository and install the required libraries:
 
@@ -96,7 +86,7 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 Run the Streamlit application using:
 
@@ -108,7 +98,7 @@ The application will open in your web browser.
 
 ---
 
-## 💻 Application
+## Application
 
 The user can select a movie from the dropdown menu and click **Recommend Movies** to receive five similar movie recommendations.
 
@@ -131,14 +121,7 @@ Recommendations:
 
 * Add movie posters using the TMDB API
 * Add movie ratings and release year
-* Improve the user interface
 * Deploy the application online
-* Explore collaborative filtering techniques
 
 ---
 
-## 👩‍💻 Author
-
-**Shweta Chhabra**
-
-B.Tech – Data Science
